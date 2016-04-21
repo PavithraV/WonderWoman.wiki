@@ -112,7 +112,7 @@ Security – username and password are required for access to the system
 Quality – by keeping the interface simple and direct, quality should be kept at a maximum.
 
 3.5.	Database design
-
+![](https://cloud.githubusercontent.com/assets/16360467/14702521/8bd53a16-07c8-11e6-9c43-498efa457cf3.JPG)
  
 
 
