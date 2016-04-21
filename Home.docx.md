@@ -87,8 +87,8 @@ This project is based on the idea of a Women Empowerment, and the goal is to mak
 3.	Design Details
 3.1.	Main Design Features
 The main design features include five major parts: the architecture, the user interface design, external interface, the database, process relation, and automation.  In order to make these designs easier to understand, the design has been illustrated in attached diagrams (ER, Use Case).
-
-![](https://cloud.githubusercontent.com/assets/16360467/14702521/8bd53a16-07c8-11e6-9c43-498efa457cf3.JPG)
+3.2.    Application Architecture
+![](https://cloud.githubusercontent.com/assets/16360467/14702526/90500846-07c8-11e6-837e-e2f4cb39c5a9.JPG)
 
  
 3.3.	Technology Architecture
