@@ -139,8 +139,8 @@ A user can view expert’s details
 An administrator can modify system settings
 An administrator can modify a user
 
-
-
+Use Case Diagram
+![](https://cloud.githubusercontent.com/assets/16360467/14702530/93f312a4-07c8-11e6-9a22-69b9c6150136.JPG)
 
 
 
