@@ -67,7 +67,10 @@ The HLD will:
 •	serviceability
 2.	General Description
 2.1.	Product Perspective
- 
+        Expert account: The system allows the user to create their accounts in the system and provide features of updating          and viewing profiles.
+        Search: Search is simply local search based on key words.
+        View: Allows user to view the specialist and to chat with them.
+        Help section: Frequently asked section contain answer for questions.
 2.2.	Tools used
 1.	Astah, an UML design program, is used to generate all of the diagrams used in analysis and design phases of the project.
 2.	The project will have a relational database backend that is SQL based
